@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Brand Colors (Sage Green Dark Theme) -->
+    <color name="primary">#81C784</color>
+    <color name="primary_dark">#3B8E69</color>
+    <color name="primary_container">#2E7D32</color>
+    <color name="on_primary">#121212</color>
+    
+    <color name="secondary">#FFB74D</color>
+    <color name="secondary_container">#3E2A00</color>
+    <color name="on_secondary">#FFFFFF</color>
+    
+    <!-- Accent/Alert Colors -->
+    <color name="error">#CF6679</color>
+    <color name="error_container">#8C1D18</color>
+    <color name="on_error">#121212</color>
+
+    <color name="warning">#FFB74D</color>
+    <color name="warning_container">#FFF3E0</color>
+    
+    <!-- Surface / Background Neutral Colors (Dark Theme) -->
+    <color name="background">#121212</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="surface_variant">#2C2C2C</color>
+    
+    <color name="on_background">#E0E0E0</color>
+    <color name="on_surface">#E0E0E0</color>
+    <color name="on_surface_variant">#CACACA</color>
+    
+    <color name="outline">#8C8C8C</color>
+    
+    <!-- Custom Growth Status Zones (KMS) for Dark Mode -->
+    <color name="zone_green">#1B3B22</color>
+    <color name="zone_yellow">#3E3C1B</color>
+    <color name="zone_red">#4B1C1D</color>
+    <color name="zone_green_dark">#81C784</color>
+    <color name="zone_yellow_dark">#FFD54F</color>
+    <color name="zone_red_dark">#E57373</color>
+
+    <!-- Muted & Overlay Colors for Dark Mode -->
+    <color name="muted">#9E9E9E</color>
+    <color name="divider">#2D2D2D</color>
+    <color name="ripple">#40FFFFFF</color>
+</resources>

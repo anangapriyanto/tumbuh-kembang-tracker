@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Theme configuration inheriting from Material 3 Dark -->
+    <style name="Theme.TumbuhKembang" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">#81C784</item>
+        <item name="colorPrimaryDark">#3B8E69</item>
+        <item name="colorOnPrimary">#121212</item>
+        <item name="colorPrimaryContainer">#2E7D32</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">#FFB74D</item>
+        <item name="colorOnSecondary">#5D3F00</item>
+        <item name="colorSecondaryContainer">#3E2A00</item>
+
+        <!-- Neutral and status colors -->
+        <item name="android:windowBackground">#121212</item>
+        <item name="colorSurface">#1E1E1E</item>
+        <item name="colorOnSurface">#E0E0E0</item>
+        <item name="colorSurfaceVariant">#2C2C2C</item>
+        <item name="colorOnSurfaceVariant">#CACACA</item>
+        
+        <item name="colorError">#CF6679</item>
+        <item name="colorOnError">#121212</item>
+        <item name="colorErrorContainer">#8C1D18</item>
+
+        <!-- Status Bar and Navigation Bar Styling for Dark Mode -->
+        <item name="android:statusBarColor">#121212</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">#121212</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

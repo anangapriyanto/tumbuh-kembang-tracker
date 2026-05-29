@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_dashboard">
+
+    <fragment
+        android:id="@+id/navigation_dashboard"
+        android:name="com.tumbuhkembang.presentation.ui.dashboard.DashboardFragment"
+        android:label="Beranda"
+        tools:layout="@layout/fragment_dashboard" />
+
+    <fragment
+        android:id="@+id/navigation_growth"
+        android:name="com.tumbuhkembang.presentation.ui.growth.GrowthFragment"
+        android:label="Tumbuh"
+        tools:layout="@layout/fragment_growth" />
+
+    <fragment
+        android:id="@+id/navigation_milestone"
+        android:name="com.tumbuhkembang.presentation.ui.milestone.MilestoneFragment"
+        android:label="Kembang"
+        tools:layout="@layout/fragment_milestone" />
+
+    <fragment
+        android:id="@+id/navigation_immunization"
+        android:name="com.tumbuhkembang.presentation.ui.immunization.ImmunizationFragment"
+        android:label="Imunisasi"
+        tools:layout="@layout/fragment_immunization" />
+
+</navigation>

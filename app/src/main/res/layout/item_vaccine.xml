@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="16dp">
+
+    <!-- Vertical Timeline Line -->
+    <View
+        android:id="@+id/view_timeline_line"
+        android:layout_width="2dp"
+        android:layout_height="0dp"
+        android:background="@color/divider"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/iv_timeline_dot"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginStart="24dp"/>
+
+    <!-- Timeline Dot -->
+    <ImageView
+        android:id="@+id/iv_timeline_dot"
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:src="@drawable/ic_checklist"
+        app:tint="@color/primary"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/card_vaccine"
+        android:layout_marginStart="17dp"
+        android:layout_marginTop="16dp"
+        tools:ignore="ContentDescription" />
+
+    <!-- Vaccine Card Content -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/card_vaccine"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="8dp"
+        app:cardCornerRadius="12dp"
+        app:cardBackgroundColor="@color/surface"
+        app:strokeWidth="1dp"
+        app:strokeColor="@color/divider"
+        app:cardElevation="2dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/iv_timeline_dot"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:padding="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Vaccine Name -->
+            <TextView
+                android:id="@+id/tv_vaccine_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Hepatitis B (HB-0)"
+                android:textColor="@color/on_surface"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toStartOf="@id/tv_vaccine_status"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <!-- Status Tag -->
+            <TextView
+                android:id="@+id/tv_vaccine_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/badge_background"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="2dp"
+                android:text="Terjadwal"
+                android:textColor="@color/primary"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <!-- Target Age -->
+            <TextView
+                android:id="@+id/tv_vaccine_target_age"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Usia 0-24 jam"
+                android:textColor="@color/muted"
+                android:textSize="12sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tv_vaccine_name" />
+
+            <!-- Description -->
+            <TextView
+                android:id="@+id/tv_vaccine_desc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Pemberian vaksin Hepatitis B pertama setelah lahir untuk mencegah transmisi vertikal dari ibu."
+                android:textColor="@color/on_surface_variant"
+                android:textSize="12sp"
+                app:layout_constraintTop_toBottomOf="@id/tv_vaccine_target_age" />
+
+            <!-- Footer Details (Hospital, Batch etc.) -->
+            <LinearLayout
+                android:id="@+id/layout_vaccine_footer"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_vaccine_desc"
+                tools:ignore="UseCompoundDrawables">
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/divider"
+                    android:layout_marginVertical="8dp"/>
+
+                <TextView
+                    android:id="@+id/tv_vaccine_record_detail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Diberikan pada: 28 Mei 2026\nFaskes: Klinik Bunda\nNo. Batch: HB73812"
+                    android:textSize="11sp"
+                    android:textColor="@color/muted" />
+
+            </LinearLayout>
+
+            <!-- Action Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_action_vaccine"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tandai Selesai"
+                android:textColor="@color/primary"
+                android:textSize="11sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/layout_vaccine_footer" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

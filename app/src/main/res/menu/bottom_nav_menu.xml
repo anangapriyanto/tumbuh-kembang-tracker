@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_dashboard"
+        android:icon="@drawable/ic_home"
+        android:title="Beranda" />
+
+    <item
+        android:id="@+id/navigation_growth"
+        android:icon="@drawable/ic_chart"
+        android:title="Tumbuh" />
+
+    <item
+        android:id="@+id/navigation_milestone"
+        android:icon="@drawable/ic_checklist"
+        android:title="Kembang" />
+
+    <item
+        android:id="@+id/navigation_immunization"
+        android:icon="@drawable/ic_vaccine"
+        android:title="Imunisasi" />
+
+</menu>
